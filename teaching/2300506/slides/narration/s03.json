@@ -263,7 +263,7 @@
  "act1-answer": {
   "text": [
    "Here are the reference values from 400,000 runs: a mean of 57, a tenth percentile of minus 208, a ninetieth percentile of 321, and a 40 percent chance of loss.",
-   "With a thousand runs, the standard error of the mean is about 201 divided by the square root of 1,000, which is 6.4. So two careful pairs can differ by about 13 in the mean.",
+   "With a thousand runs, the standard error of the mean is about 201 divided by the square root of 1,000, which is 6.4. So the mean of each pair lies within about 13 of the true mean, and two careful pairs can differ by up to about 18.",
    "Both groups of inputs matter. Fixing price and cathode cost cuts the standard deviation from 201 to 149. Fixing demand at 1.7 cuts it to 136.",
    "The margin is small, so its uncertainty is multiplied by the volume and by the annuity factor."
   ],
@@ -276,15 +276,15 @@
     ],
     [
      16.22,
-     30.89
+     34.82
     ],
     [
-     31.24,
-     46.07
+     35.17,
+     50.0
     ],
     [
-     46.42,
-     53.5
+     50.35,
+     57.43
     ]
    ]
   }

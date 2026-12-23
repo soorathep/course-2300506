@@ -233,7 +233,7 @@ Observed variation = part-to-part variation + measurement variation.
 Measure the 10 printed line segments twice with your ruler, in millimeters to one decimal. Cover your first readings before the second round.
 :::
 
-1. **Repeatability:** for each segment, take the difference between your two readings. Average the 10 differences, then divide by 1.128.
+1. **Repeatability:** for each segment, take the absolute difference between your two readings (the range). Average the 10 ranges, then divide by 1.128.
 2. **Reproducibility:** enter your mean of all 20 readings in the class sheet. The standard deviation of the class means estimates it.
 3. **Parts:** the standard deviation of the 10 segment means over the whole class.
 4. Compute %GRR and ndc. Is a ruler fit to tell these segments apart?

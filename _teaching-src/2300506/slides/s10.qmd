@@ -122,7 +122,7 @@ State the decision or process, the data you have or would collect, the model, th
 [Groups, then pairs · 25 minutes · review checklist and idea card]{.act-label}
 
 ::: {.prompt}
-Part 1 (15 minutes). Swap your draft network plan with another group and review it against the checklist.
+Part 1 (15 minutes). Your network plan must pass the six checks below. Agree who in your group does each one, then swap your list with another group and question one point.
 :::
 
 ::: {.two}

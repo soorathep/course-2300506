@@ -117,13 +117,13 @@ After the break: a drift of half a standard error. How long until the X-bar char
   <tbody>
     <tr><td>X-bar chart, 3σ limits</td><td class="num">370</td><td class="num">155</td><td class="num">44</td></tr>
     <tr><td>CUSUM, k = 0.5, h = 4.77</td><td class="num">370</td><td class="num">35</td><td class="num">10</td></tr>
-    <tr><td>EWMA, λ = 0.1, L = 2.7</td><td class="num">370</td><td class="num hit">25</td><td class="num">7.5</td></tr>
+    <tr><td>EWMA, λ = 0.1, L = 2.7</td><td class="num">356</td><td class="num hit">25</td><td class="num">7.5</td></tr>
   </tbody>
 </table>
 ```
 
 ::: {.bridge}
-All three charts raise a false alarm about once every 370 subgroups. For a shift of half a standard error, 0.04 mg/cm², the X-bar chart needs about 155 hours, almost a week of production, to notice; EWMA needs about 25.
+All three charts raise a false alarm about once every 356 to 370 subgroups. For a shift of half a standard error, 0.04 mg/cm², the X-bar chart needs about 155 hours, almost a week of production, to notice; EWMA needs about 25.
 :::
 
 [Run lengths from simulation, as checked for this course. σ~x̄~ = 0.172 / √5 = 0.077 mg/cm².]{.note-line}
@@ -136,7 +136,9 @@ All three charts raise a false alarm about once every 370 subgroups. For a shift
 
 z~t~ = λ x̄~t~ + (1 − λ) z~t−1~, starting at z~0~ = 20.05
 
-With λ = 0.1, each new subgroup gets 10% weight and older subgroups fade. Limits narrow to 20.05 ± 0.048 mg/cm².
+With λ = 0.1, each new subgroup gets 10% weight and older subgroups fade.
+
+Limits at subgroup t: 20.05 ± 2.7 σ~x̄~ √(λ/(2 − λ) × (1 − (1 − λ)^2t^)). They widen from ±0.021 at t = 1 to ±0.028 and ±0.033, and settle at ±0.048 mg/cm².
 :::
 ::: {}
 **CUSUM** (cumulative sum)

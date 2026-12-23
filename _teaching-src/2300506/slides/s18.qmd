@@ -116,7 +116,7 @@ From last week's coating-line log (output counted in cell equivalents), compute 
   <div class="w-controls">
     <label class="w-slider">Die changes, h <strong id="oex-dv">9</strong><input type="range" id="oex-d" min="0" max="20" step="1" value="9"></label>
     <label class="w-slider">Cells made <strong id="oex-mv">37,260</strong><input type="range" id="oex-m" min="30000" max="45000" step="60" value="37260"></label>
-    <label class="w-slider">Good first time, % <strong id="oex-qv">97.2</strong><input type="range" id="oex-q" min="85" max="99.5" step="0.01" value="97.198"></label>
+    <label class="w-slider">Good first time, % <strong id="oex-qv">97.2</strong><input type="range" id="oex-q" min="85" max="99.5" step="0.001" value="97.198"></label>
   </div>
   <svg id="oex-svg" viewBox="0 0 1160 230" role="img" aria-label="Weekly losses in cells, largest first"></svg>
   <div class="w-readout" id="oex-out" aria-live="polite"></div>
@@ -195,7 +195,7 @@ Outline your Block 2 research note: one Linear Programming or Quality Control me
 3. **On your own, 4 minutes.** Revise one point after the feedback.
 
 ::: {.selfstudy}
-Studying alone: use the method table in Session 10 as a checklist, and write the outline before you go on.
+Studying alone: use the questions in step 2 as your own checklist, and write the outline before you go on.
 :::
 
 ## Group clinic · 15 minutes {#clinic}

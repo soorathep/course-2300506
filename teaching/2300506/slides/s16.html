@@ -37,7 +37,7 @@
     .display.math{display: block; text-align: center; margin: 0.5rem auto;}
   </style>
   <link rel="stylesheet" href="s16_files/libs/revealjs/dist/theme/quarto-b334f3268ccd5e08bfe37898af6488d3.css">
-  <link rel="stylesheet" href="slides.css?v=fd7ce5f6">
+  <link rel="stylesheet" href="slides.css?v=1f97f613">
   <link href="s16_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="s16_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="s16_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -252,11 +252,11 @@ Soorathep Kheawhom, Ph.D., FRSC
   <tbody>
     <tr><td>X-bar chart, 3σ limits</td><td class="num">370</td><td class="num">155</td><td class="num">44</td></tr>
     <tr><td>CUSUM, k = 0.5, h = 4.77</td><td class="num">370</td><td class="num">35</td><td class="num">10</td></tr>
-    <tr><td>EWMA, λ = 0.1, L = 2.7</td><td class="num">370</td><td class="num hit">25</td><td class="num">7.5</td></tr>
+    <tr><td>EWMA, λ = 0.1, L = 2.7</td><td class="num">356</td><td class="num hit">25</td><td class="num">7.5</td></tr>
   </tbody>
 </table>
 <div class="bridge">
-<p>All three charts raise a false alarm about once every 370 subgroups. For a shift of half a standard error, 0.04 mg/cm², the X-bar chart needs about 155 hours, almost a week of production, to notice; EWMA needs about 25.</p>
+<p>All three charts raise a false alarm about once every 356 to 370 subgroups. For a shift of half a standard error, 0.04 mg/cm², the X-bar chart needs about 155 hours, almost a week of production, to notice; EWMA needs about 25.</p>
 </div>
 <p><span class="note-line">Run lengths from simulation, as checked for this course. σ<sub>x̄</sub> = 0.172 / √5 = 0.077 mg/cm².</span></p>
 </section>
@@ -266,7 +266,8 @@ Soorathep Kheawhom, Ph.D., FRSC
 <div>
 <p><strong>EWMA</strong> (exponentially weighted moving average)</p>
 <p>z<sub>t</sub> = λ x̄<sub>t</sub> + (1 − λ) z<sub>t−1</sub>, starting at z<sub>0</sub> = 20.05</p>
-<p>With λ = 0.1, each new subgroup gets 10% weight and older subgroups fade. Limits narrow to 20.05 ± 0.048 mg/cm².</p>
+<p>With λ = 0.1, each new subgroup gets 10% weight and older subgroups fade.</p>
+<p>Limits at subgroup t: 20.05 ± 2.7 σ<sub>x̄</sub> √(λ/(2 − λ) × (1 − (1 − λ)<sup>2t</sup>)). They widen from ±0.021 at t = 1 to ±0.028 and ±0.033, and settle at ±0.048 mg/cm².</p>
 </div>
 <div>
 <p><strong>CUSUM</strong> (cumulative sum)</p>

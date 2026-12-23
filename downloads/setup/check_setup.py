@@ -28,13 +28,11 @@ print("2300506 setup check  |  Python " + platform.python_version() + "  |  " + 
 print("-" * 72)
 
 v = sys.version_info
-if v >= (3, 12):
+if v >= (3, 10):
+    # PuLP 3 and the other course packages run on Python 3.10 and newer; the guide recommends 3.11 or newer.
     ok("Python " + platform.python_version())
-elif v >= (3, 10):
-    fix("Python " + platform.python_version() + " works for most tasks, but recent PuLP needs Python 3.12 or newer",
-        "install Python 3.12 or newer from python.org, then install the packages again")
 else:
-    fix("Python " + platform.python_version() + " is too old", "install Python 3.12 or newer from python.org")
+    fix("Python " + platform.python_version() + " is too old", "install Python 3.11 or newer from python.org, then install the packages again")
 
 PIP = 'python -m pip install -i ' + MIRROR + ' '
 for name, pipname in [("numpy", "numpy"), ("scipy", "scipy"), ("pandas", "pandas"), ("matplotlib", "matplotlib")]:

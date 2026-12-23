@@ -152,3 +152,10 @@
 .reveal .w-choice[aria-pressed="true"] { background: #0F6E6B; color: #fff; }
 .reveal .w-choice:disabled { cursor: default; }
 .reveal .w-choice:disabled:not([aria-pressed="true"]) { opacity: .55; }
+
+/* Title slide: author and course line aligned with the title, readable when projected */
+#title-slide .quarto-title-author { padding-left: 0; padding-right: 0; }
+#title-slide .quarto-title-affiliation { text-align: left; font-size: 0.5em; color: #8E9AA3; margin: 0.45em 0 0 0; }
+
+/* Table headers keep the case they are written in, so symbols and units stay correct (σ, t_e, MWh, mg/cm²) */
+.reveal table th { text-transform: none; letter-spacing: 0.02em; }

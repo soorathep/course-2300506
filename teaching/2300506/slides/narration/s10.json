@@ -122,7 +122,7 @@
  "act1": {
   "text": [
    "Activity, in two parts.",
-   "In part one, for fifteen minutes, swap your draft network plan with another group and review it against the six checks on the slide.",
+   "In part one, for fifteen minutes, read the six checks on the slide. Your network plan must pass all of them. Agree who in your group does each one, then swap your list with another group and question one point.",
    "Pay particular attention to the on-time probability. It should come from a simulation, not from PERT alone.",
    "In part two, for ten minutes, write a three-sentence idea card for your research note: the decision, the method, and the data. Swap it with a partner, and ask one question about theirs."
   ],
@@ -135,15 +135,15 @@
     ],
     [
      2.39,
-     11.12
+     16.32
     ],
     [
-     11.47,
-     19.74
+     16.67,
+     24.95
     ],
     [
-     20.09,
-     33.04
+     25.3,
+     38.25
     ]
    ]
   }

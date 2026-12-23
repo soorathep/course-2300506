@@ -46,7 +46,7 @@ Question for today: the plant manager will call with what-if questions. How many
 ::: {}
 ```{=html}
 <svg viewBox="0 0 520 330" role="img" aria-label="Simplex path on the CellCo feasible region: from the origin to (0, 60) to (30, 60)">
-  <defs><marker id="sx-a" markerWidth="10" markerHeight="10" refX="6" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#E29A2D"/></marker></defs>
+  <defs><marker id="sx-a" viewBox="0 0 10 10" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#E29A2D"/></marker></defs>
   <g font-family="Source Sans 3, sans-serif" font-size="18">
     <polygon points="60,310 60,70 180,70 396,214 460,310" fill="#DFC98F" opacity="0.55"/>
     <line x1="60" y1="310" x2="500" y2="310" stroke="#333F4A"/><line x1="60" y1="310" x2="60" y2="20" stroke="#333F4A"/>

@@ -224,7 +224,7 @@ Studying alone: write your four numbers and your answer to question 3 before you
 ::: {}
 With 400,000 runs, option A has mean **57**, P10 **−208**, P90 **321** and P(loss) **40%**.
 
-With 1,000 runs, the standard deviation of NPV is about 201, so the standard error of the mean is 201/√1000 ≈ **6.4**. Two honest pairs can differ by about ±13 in the mean.
+With 1,000 runs, the standard deviation of NPV is about 201, so the standard error of the mean is 201/√1000 ≈ **6.4**. The mean of each pair lies within about ±13 of the true mean, so two honest pairs can differ by up to about 18.
 :::
 ::: {}
 ::: {.route-question}
