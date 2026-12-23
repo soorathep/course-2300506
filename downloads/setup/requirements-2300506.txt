@@ -1,0 +1,18 @@
+# 2300506 Industrial Science: Python packages for the notebooks of W3, W6, W7 and W8.
+#
+# Online (Tsinghua mirror, fast in mainland China):
+#   python -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r requirements-2300506.txt
+#
+# Offline: on a computer with internet access, with the same operating system and Python version as the laptop, run
+#   python -m pip download -r requirements-2300506.txt -d wheels
+# copy the "wheels" folder and this file to the laptop, then run
+#   python -m pip install --no-index --find-links wheels -r requirements-2300506.txt
+#
+# Then check the result with:  python check_setup.py
+numpy
+scipy
+pandas
+matplotlib
+jupyterlab
+pulp>=3,<4
+highspy
